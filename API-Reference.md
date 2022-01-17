@@ -1,4 +1,4 @@
-Welcome to the Shopify wiki!
+Welcome!
 This is the summary of the RESTful services integration tests using HTTP requests.
 ## Test Cases for Inventory
 |   Title | Create an inventory |
